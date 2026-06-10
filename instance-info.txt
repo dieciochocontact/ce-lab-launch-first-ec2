@@ -1,0 +1,37 @@
+=== System Information ===
+NAME="Amazon Linux"
+VERSION="2"
+ID="amzn"
+ID_LIKE="centos rhel fedora"
+VERSION_ID="2"
+PRETTY_NAME="Amazon Linux 2"
+ANSI_COLOR="0;33"
+CPE_NAME="cpe:2.3:o:amazon:amazon_linux:2"
+HOME_URL="https://amazonlinux.com/"
+SUPPORT_END="2026-06-30"
+
+=== Resources ===
+              total        used        free      shared  buff/cache   available
+Mem:           940M        117M        370M        560K        452M        674M
+Swap:            0B          0B          0B
+Filesystem      Size  Used Avail Use% Mounted on
+devtmpfs        462M     0  462M   0% /dev
+tmpfs           471M     0  471M   0% /dev/shm
+tmpfs           471M  436K  470M   1% /run
+tmpfs           471M     0  471M   0% /sys/fs/cgroup
+/dev/nvme0n1p1  8.0G  2.3G  5.8G  29% /
+tmpfs            95M     0   95M   0% /run/user/1000
+
+=== Network ===
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    inet 127.0.0.1/8 scope host lo
+       valid_lft forever preferred_lft forever
+    inet6 ::1/128 scope host 
+       valid_lft forever preferred_lft forever
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 9001 qdisc mq state UP group default qlen 1000
+    link/ether 02:b7:ee:80:db:b3 brd ff:ff:ff:ff:ff:ff
+    inet 172.31.63.91/20 brd 172.31.63.255 scope global dynamic eth0
+       valid_lft 3185sec preferred_lft 3185sec
+    inet6 fe80::b7:eeff:fe80:dbb3/64 scope link 
+       valid_lft forever preferred_lft forever
